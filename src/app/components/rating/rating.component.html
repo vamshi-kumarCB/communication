@@ -1,1 +1,16 @@
-<p>rating works!</p>
+<span class="heading"></span>
+
+<!-- Full stars -->
+<span *ngFor="let _ of fullStars">
+  <i class="fa fa-star checked"></i>
+</span>
+
+<!-- Half star -->
+<span *ngIf="hasHalfStar">
+  <i class="fa fa-star-half-alt checked"></i>
+</span>
+
+<!-- Empty stars -->
+<span *ngFor="let _ of emptyStars">
+  <i class="fa fa-star"></i>
+</span>

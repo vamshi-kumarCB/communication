@@ -1,1 +1,8 @@
-<p>create-button works!</p>
+<div *ngIf="product">
+  <p> <strong> Name: </strong>{{ product.name }}</p>
+  <p> <strong> Price: </strong>₹ {{ product.price }}</p>
+  <p><strong>Rating: </strong> <app-rating [rating]="product.rating"></app-rating></p><br>
+
+  <button (click)="create.emit()">Create Product</button>
+</div>
+

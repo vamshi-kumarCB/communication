@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Product } from 'src/app/product';
 
 @Component({
   selector: 'app-view-product',
@@ -6,5 +7,7 @@ import { Component } from '@angular/core';
   styleUrls: ['./view-product.component.css']
 })
 export class ViewProductComponent {
+  @Input() product: Product | null = null;
+  @Output() delete = new EventEmitter<void>();
 
 }

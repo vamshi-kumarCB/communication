@@ -1,0 +1,35 @@
+p {
+  margin: 4px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #222;
+}
+
+button {
+  padding: 10px 18px;
+  margin-right: 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  color: white;
+  transition: background-color 0.3s ease;
+  margin-left: 40%;
+}
+
+button:first-of-type {
+  background-color: #4caf50; /* Green */
+}
+
+button:first-of-type:hover {
+  background-color: #388e3c;
+}
+
+button.delete {
+  background-color: #f44336; /* Red */
+}
+
+button.delete:hover {
+  background-color: #c62828;
+}
