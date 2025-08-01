@@ -1,21 +1,25 @@
 <div class="parent">
-
-    <div class="left">
-    <div class="slide-1">
-
+  <div class="left">
+    <div class="slide slide-1">
+      <h1><strong>Create Product</strong></h1>
+      <app-create-item [product]="productData"></app-create-item>
     </div>
-    <div class="slide-2">
+    <div class="slide slide-2">
+      <h1><strong>Product Review</strong></h1>
+      <app-create-button
+        [product]="productData"
+        (create)="createProduct()"
+      ></app-create-button>
     </div>
+  </div>
+  <div class="right">
+    <div class="slide slide-3">
+      
+      <app-display-product [product]="selectedProduct"  (view)="viewProduct()" (delete)="deleteProduct()"></app-display-product>
     </div>
-         
-    <div class="right">
-    <div class="slide-3 ">
-
+    <div class="slide slide-4">
+      
+      <app-view-product [product]="previewProduct"></app-view-product>
     </div>
-    <div class="slide-4">
-
-    </div>
-    </div>
-    
-
+  </div>
 </div>

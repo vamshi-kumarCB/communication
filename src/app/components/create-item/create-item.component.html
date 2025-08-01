@@ -1,1 +1,14 @@
-<p>create-item works!</p>
+
+<label>Enter Product Name:</label>
+<input type="text" [(ngModel)]="product.name" placeholder="Enter Product Name" />
+
+<label>Enter Product Price:</label>
+<input type="number" [(ngModel)]="product.price" placeholder="Enter Product Price" />
+
+<label>Enter Product URL:</label>
+<input type="text" [(ngModel)]="product.imageUrl" placeholder="Enter Image URL" />
+
+<label>Rating:</label>
+<select [(ngModel)]="product.rating">
+  <option *ngFor="let r of [0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5]" [value]="r">{{ r }}</option>
+</select>

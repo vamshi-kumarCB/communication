@@ -1,1 +1,12 @@
-<p>display-product works!</p>
+<div *ngIf="product" class="card">
+  <h1><strong>View Product Details</strong></h1>
+  <p><strong>Name : </strong>{{ product.name }}</p>
+  <p><strong>Price:</strong> ₹{{ product.price }}</p>
+  <p><strong>Rating:</strong> <app-rating [rating]="product.rating"></app-rating></p>
+  <button (click)="view.emit()">Preview Product</button>
+  <button (click)="delete.emit()" class="delete">Delete Product</button>
+</div>
+
+<div *ngIf="!product">
+  <h2>No Products</h2>
+</div>

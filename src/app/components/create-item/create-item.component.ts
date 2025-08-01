@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Product } from 'src/app/product';
 
 @Component({
   selector: 'app-create-item',
@@ -6,5 +7,8 @@ import { Component } from '@angular/core';
   styleUrls: ['./create-item.component.css']
 })
 export class CreateItemComponent {
+
+  @Input() product!: Product;
+
 
 }
