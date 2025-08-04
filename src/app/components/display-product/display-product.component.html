@@ -1,10 +1,19 @@
+<h1><strong>View Product Details</strong></h1>
 <div *ngIf="product" class="card">
-  <h1><strong>View Product Details</strong></h1>
+  <div class="content">
+    <h3><strong>Product</strong></h3>
   <p><strong>Name : </strong>{{ product.name }}</p>
   <p><strong>Price:</strong> ₹{{ product.price }}</p>
   <p><strong>Rating:</strong> <app-rating [rating]="product.rating"></app-rating></p>
+  </div>
+  <div class =btnn>
+    <div>
   <button (click)="view.emit()">Preview Product</button>
+  </div>
+  <div>
   <button (click)="delete.emit()" class="delete">Delete Product</button>
+  </div>
+  </div>
 </div>
 
 <div *ngIf="!product">
